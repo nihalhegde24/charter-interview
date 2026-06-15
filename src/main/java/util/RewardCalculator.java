@@ -1,0 +1,18 @@
+package util;
+@Component
+public class RewardCalculator {
+
+
+    public int calculateReward(double amount)
+    {
+        if(amount<=50)
+        {
+            return 0;
+        }
+        if(amount<=100)
+            return (int) (amount-50);
+
+        return (int) ((amount-100)*2+50);
+
+    }
+}
